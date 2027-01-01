@@ -1612,8 +1612,13 @@
       padding: clamp(1.5rem, 3.5vw, 2.5rem);
       box-shadow: var(--shadow-sm);
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 2rem;
+    }
+
+    .contact-lead,
+    .contact-list {
+      min-width: 0;
     }
 
     @media (min-width: 820px) {
@@ -2748,12 +2753,15 @@
               Reach out by email or connect through the profiles listed here.
             </p>
             <div class="contact-email-box">
-              <a href="mailto:harishbalajis2005@gmail.com" class="btn btn-primary btn-sm">
+              <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=harishbalajis2005@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect width="20" height="16" x="2" y="4" rx="2"/>
                   <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
                 </svg>
-                <span>Email me</span>
+                <span>Open in Gmail</span>
+              </a>
+              <a href="mailto:harishbalajis2005@gmail.com" class="btn btn-secondary btn-sm">
+                <span>Email app</span>
               </a>
               <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn" data-email="harishbalajis2005@gmail.com">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
