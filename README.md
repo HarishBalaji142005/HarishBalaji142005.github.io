@@ -15,7 +15,7 @@ Personal one-page portfolio website for **Harish Balaji**, an entry-level AI & M
 ## Sections
 
 1. **Hero** — Introduction, title, and quick-facts snapshot
-2. **About** — Academic highlights (CGPA 8.41, Minor in Fintech and Blockchain, 150+ problems solved on LeetCode and GeeksforGeeks, IEEE NCECTISS-26 research paper, Placement Student Coordinator)
+2. **About** — Academic highlights (CGPA 8.41, Minor in Fintech and Blockchain, 150+ problems solved on LeetCode and GeeksforGeeks, IEEE NCECTISS-26 research paper, Placement Student Coordinator in the Department of IT)
 3. **Skills & Technologies** — Domain-grouped skills (Languages, Machine learning, AI, Libraries, Tools, Fundamentals)
 4. **Experience** — AI/ML Intern, Vulture Lines Tech Management Pvt. Ltd.
 5. **Projects**
