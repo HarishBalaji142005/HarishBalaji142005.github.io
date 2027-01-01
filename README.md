@@ -36,7 +36,7 @@ Hosted directly from `index.html` using **GitHub Pages**:
 
 ## Contact
 
-- **Email:** harishbalajis2005@gmail.com
+- **Email:** [harishbalajis2005@gmail.com](mailto:harishbalajis2005@gmail.com) ([Open in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=harishbalajis2005@gmail.com))
 - **LinkedIn:** https://www.linkedin.com/in/harish-balaji-222749327
 - **GitHub:** https://github.com/HarishBalaji142005
 - **LeetCode:** https://leetcode.com/u/harishbalajis14
