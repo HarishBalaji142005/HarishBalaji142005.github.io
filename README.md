@@ -6,7 +6,7 @@ Personal one-page portfolio website for **Harish Balaji**, an entry-level AI & M
 
 ## Features
 
-- Responsive, mobile-first single-file design (`index.html` with inline CSS and JavaScript)
+- Clean separation of concerns across `index.html` (structure & content), `style.css` (styling, themes & print layout), and `script.js` (interactivity & resume export)
 - Light and dark mode toggle with saved preference (`localStorage`) and system theme detection
 - Accessible navigation with active-section highlighting, skip link, keyboard-friendly dialogs, and reduced-motion support
 - Built-in printable and downloadable resume view generated from portfolio details
@@ -28,9 +28,9 @@ Personal one-page portfolio website for **Harish Balaji**, an entry-level AI & M
 
 ## Deployment
 
-Hosted directly from `index.html` using **GitHub Pages**:
+Hosted directly from `index.html`, `style.css`, and `script.js` using **GitHub Pages**:
 
-1. Upload `index.html` (and this `README.md`) to `HarishBalaji142005.github.io`. (The profile photo is embedded directly in `index.html`.)
+1. Upload `index.html`, `style.css`, `script.js` (and this `README.md`) to `HarishBalaji142005.github.io`. (The profile photo is embedded directly in `index.html`.)
 2. Go to **Settings → Pages**.
 3. Under **Source**, choose **Deploy from a branch** → `main` → `/ (root)` → **Save**.
 
