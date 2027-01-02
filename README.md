@@ -17,10 +17,10 @@ Personal one-page portfolio website for **Harish Balaji**, an entry-level AI & M
 1. **Hero** — Introduction, title, and quick-facts snapshot
 2. **About** — Academic highlights (CGPA 8.41, Minor in Fintech and Blockchain, 150+ problems solved on LeetCode and GeeksforGeeks, IEEE NCECTISS-26 research paper, Placement Student Coordinator in the Department of IT)
 3. **Skills & Technologies** — Domain-grouped skills (Languages, Machine learning, AI, Libraries, Tools, Fundamentals)
-4. **Experience** — AI/ML Intern, Vulture Lines Tech Management Pvt. Ltd.
+4. **Experience** — AI/ML Intern, Vulture Lines Tech Management Pvt. Ltd. — [GitHub](https://github.com/HarishBalaji142005/Customer-segmentation)
 5. **Projects**
-   - **Multi-Modal Emotion Recognition** — Real-time face (45%), speech (35%), and text (20%) analysis with weighted late fusion (IEEE NCECTISS-26, ISBN 978-93-7858-832-7)
-   - **Sea Level Rise Prediction** — OLS and gradient descent built from scratch on 134 years of data, validated with SciPy
+   - **Multi-Modal Emotion Recognition** — Real-time face (45%), speech (35%), and text (20%) analysis with weighted late fusion (IEEE NCECTISS-26, ISBN 978-93-7858-832-7) — [GitHub](https://github.com/HarishBalaji142005/Multimodal_emotion)
+   - **Sea Level Rise Prediction** — OLS and gradient descent built from scratch on 134 years of data, validated with SciPy — [Live Demo](https://harishbalaji142005.github.io/sea-rise-prediction/) · [GitHub](https://github.com/HarishBalaji142005/sea-rise-prediction)
    - **Real-Time QR Code Scanner** — [GitHub](https://github.com/HarishBalaji142005/Scanner-project)
    - **QR Notes Share** — [GitHub](https://github.com/HarishBalaji142005/qr-notes-system)
 6. **Education & Certifications** — B.Tech IT (2022–2026), Generative AI With Python, AWS Academy Cloud Foundations, AI/ML for Geodata Analysis (ISRO)
@@ -30,7 +30,7 @@ Personal one-page portfolio website for **Harish Balaji**, an entry-level AI & M
 
 Hosted directly from `index.html` using **GitHub Pages**:
 
-1. Upload `index.html` (and this `README.md`) to `HarishBalaji142005.github.io`.
+1. Upload `index.html` (and this `README.md`) to `HarishBalaji142005.github.io`. (The profile photo is embedded directly in `index.html`.)
 2. Go to **Settings → Pages**.
 3. Under **Source**, choose **Deploy from a branch** → `main` → `/ (root)` → **Save**.
 
